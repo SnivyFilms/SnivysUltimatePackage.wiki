@@ -10,7 +10,7 @@ SCP 173 Infection | Non-disruptive | When 173 Kills someone, they become 173 as 
 SCP 173 Hydra | Disruptive | When 173 Dies, they respawn as 173, along with another person, reducing their size and health count.
 Variable Lights | Non-disruptive | Activates disco mode to the facility (effectively).
 Short People | Disruptive | Makes everyone short.
-Chaos Event | Causes chaos in the facility, see below for what Chaos Event can do to a round.
+Chaos Event | Disruptive | Causes chaos in the facility, see below for what Chaos Event can do to a round.
 Name Redacted | Non-disruptive | Removes everyones names.
 Freezing Temperatures | Disruptive | The thermostat in the facility broke and its slowly freezing over, best to get out as fast as you can.
 Snowballs Vs SCPs [Disabled] | Disruptive | Causes a snowball fight to start.
