@@ -1,3 +1,7 @@
+Passive Abilities are abilities that runs in the background of the player who has the custom ability, requiring no intervention.
+
+Active Abilities are abilities that requires user input to activate. This is more commonly seen with abilities that has toggles, or something that applies an effect for a set amount of time.
+
 Custom Ability | AbilityName | Ability Type | Description
 :---: | :---: | :---: | :------
 Active Camo | ActiveCamo | Active Ability | For a set amount of time, allows the player to go invisible unless they fire their weapon, opening/closing doors will reapply the effect.
