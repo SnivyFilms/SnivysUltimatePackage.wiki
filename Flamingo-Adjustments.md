@@ -1,0 +1,1 @@
+For the Christmas Event, when SCP-1507 is on the field, their damage and damage multiplayer can be adjusted.
