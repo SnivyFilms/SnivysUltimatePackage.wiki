@@ -1,0 +1,1 @@
+Allows for a configurable damage reduction to what ever class is specified in the Config.
