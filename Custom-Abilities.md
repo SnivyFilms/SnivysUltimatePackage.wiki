@@ -10,6 +10,7 @@ Apply Effect On Hit | ApplyEffectOnHit | Passive Ability | When a player with th
 Apply Husk Infection On Hit | ApplyHuskInfection | Passive Ability | When a player with this ability attacks another player, it gives them a chance to give them a husk infection.
 Custom Role Escape | CustomRoleEscape | Passive Ability | When a player that has this ability tries to escape, you can give them a set role or custom role.
 Charge | ChargeAbility | Active Ability | Charges towards a location.
+Custom Hume | CustomHume | Passive Ability | Gives a player a custom hume shield (like SCPs)
 Detect | Detect | Active Ability | Detects any hostiles of the player's role nearby.
 Disguised | Disguised | Passive Ability | This handles all things related to being disguised, such as preventing accidental friendly fire.
 Door Picking Ability | DoorPicking | Active Ability | When activated, the player is able to open a door.
