@@ -1,0 +1,1 @@
+It does stuff in regards to starting the round, such as opening Escape Door Final and changing decontamination time.
