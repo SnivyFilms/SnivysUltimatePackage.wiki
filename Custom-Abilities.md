@@ -16,6 +16,7 @@ Disguised | Disguised | Passive Ability | This handles all things related to bei
 Door Picking Ability | DoorPicking | Active Ability | When activated, the player is able to open a door.
 Effect Enabler Ability | EffectEnabler| Passive Ability| Handles giving effects to players
 Giving Candy Ability | GivingCandyAbility | Passive Ability | Gives candy that's listed at spawn.
+Gravity Adjuster | GravityAdjuster | Passive Ability | Adjusts the player's gravity on a per ability basis
 Healing Mist | HealingMist | Active Ability | Activates a short term healing AOE effect.
 Heal on Kill | HealOnKill | Passive Ability | Heals on kill, hopefully self explainitory on what that does.
 Infinite Stamina | InfiniteStamina | Passive Ability | Gives the player infinite stamina.
