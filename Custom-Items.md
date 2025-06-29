@@ -27,7 +27,7 @@ Multibang | Flash Bang | 42 | 15% Chance in Light Armory, Heavy Armory, 049's Ar
 Pathfinder Grenade | Flash Bang | 43 | 15% Chance in MicroHID, Guaranteed to spawn on MTF Vanguard | 1 | When detonates, spawns lines to any players in the area.
 Prototype Keycard Basic | Custom Keycard | 44 | 0% Chance in normal play, Guaranteed to spawn in MicroHID, Heavy Armory, 049's Armory, GR18, 106's Room, 330's Control Room, or 173's Gate Room during Operation Crossfire | 1 | A Keycard needed to be collected and refined into the Prototype Keycard Refined during Operation Crossfire.
 Prototype Keycard Refined | Custom Keycard | 45 | Guaranteed to spawn when upgrading Prototype Keycard Basic in 914 | 0 | The upgraded keycard from 914 for Operation Crossfire.
-ADATS-I | Logicer | 46 | Cannot Spawn | 0 | [!WARNING] A grenade launcher. This is an item that has no dev support, its extremely questionably made and shouldnt be used often if at all.
+ADATS-I | Logicer | 46 | Cannot Spawn | 0 | A grenade launcher. This is an item that has no dev support, its extremely questionably made and shouldnt be used often if at all.
 Portable Intercom | Radio | 47 | 10% Chance to spawn in MicroHID, 096's Room, GR-18, 106's Room, and Heavy Test Room | 1 | When turned on/off, it will grant global intercom to the user.
 Husk Grenade | Flash Bang | 48 | 10% Chance to spawn in MicroHID, Heavy Armory, 049's Armory, 096's Room, 079's Armory | 5 | When detonated, it will give every human a husk infection if in range of detonation.
 Calyxanide | Adrenline | 49 | 50% Chance to spawn in 939's Room, Heavy Armory, 049's Armory, 079's Armory | 2 | When used, it will cure a player of a Husk Infection.
