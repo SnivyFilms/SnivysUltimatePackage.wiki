@@ -4,7 +4,7 @@ RoleName | RoleID | Abilities | Spawn Type | Start Team | Description
 :---: | :---: | :---: | :---: | :---: | :------
 Containment Engineer | 30 | Restricted Escape | Immediately when a round begins | Scientist | A Scientist is randomly selected and is set into Enterance Zone with a Containment Engineer Keycard.
 Protocol Enforcer | 31 | None | Immediately when a round begins | Guard | A lighter facility guard that spawns in light containment zone. They spawn with a Tranquilizer, Medkit, Painkillers, Radio, Light Armor, and a Zone Manager Keycard.
-Biochemist| 32 | Healing Mist, Martyrdom, Custom Role Escape | Scientist | Immediately when a round begins | A Scientist genetically altered.
+Biochemist| 32 | Healing Mist, Martyrdom, Custom Role Escape | Immediately when a round begins | Scientist | A Scientist genetically altered.
 Containment Guard | 33 | None | Immediately when a round begins | Guard | A Facility Guard specializing in recontaining SCPs.
 Border Patrol | 34 | None | Given by Admin Command only | Other | A facility guard specialized in ensuring safe passage from Enterance and Heavy Checkpoints.
 Nightfall | 35 | Data Missing | Data Missing | Data Missing | Data Missing.
@@ -21,12 +21,12 @@ Medic SCP-049-2 | 45 | Healing Mist, Effect Enabler | Chance during revive from 
 Lock-picker Class D | 46 | Door Picking | Immediately when a round begins | ClassD | A Class D that used to be a lock picker, can open some keycard doors if they dont have the keycard.
 MTF Demolitionist | 47 | None | During a MTF Spawn Wave | Ntf | A MTF Member that specializes in explosives.
 Vanguard | 48 | None | During a MTF Spawn Wave | Ntf | A MTF Member with an alternative loadout, being able to mark a target to do recieve more damage for a short time.
-Theoretical Physicist Scientist | 49 | Pocket Dimension Escape Chance, Custom Role Escape | Scientist | Immediately when a round begins | A Scientist that believes that the Pocket Dimension has a lot more. Has 2 guaranteed escapes from Pocket Dimension to SCP-106's room.
+Theoretical Physicist Scientist | 49 | Pocket Dimension Escape Chance, Custom Role Escape | Immediately when a round begins | Scientist | A Scientist that believes that the Pocket Dimension has a lot more. Has 2 guaranteed escapes from Pocket Dimension to SCP-106's room.
 MTF Paramedic | 50 | Healing Mist, Reviving Mist | Chance during a MTF Spawn Wave | Ntf | A MTF member that specializes in healing teammates.
 Class-D Analyst | 51 | Detect, Custom Role Escape | Immediately when a round begins | ClassD | A Class D that has some analysis abilities.
-Class-D Tank | 52 | Effect Enabler, Scale Ability, Custom Role Escape | ClassD | Immediately when a round begins | A Class-D that can take a bit more punishment than other Class-D.
-Infected Zombie | 53 | Team Convert On Kill | Chance during revive from SCP-049 | Scp, Revived | A zombie than can convert targets to a SCP-049-2 when killing a player.
-Poisonous Zombie | 54 | Apply Effect On Hit | Chance during revive from SCP-049 | Scp, Revived | A zombie than when attacking a player, will apply the poisoned effect for 10 seconds.
+Class-D Tank | 52 | Effect Enabler, Scale Ability, Custom Role Escape | Immediately when a round begins | ClassD | A Class-D that can take a bit more punishment than other Class-D.
+Infected Zombie | 53 | Team Convert On Kill | Chance during revive from SCP-049 | Scp, Revived | A zombie that can convert targets to a SCP-049-2 when killing a player.
+Poisonous Zombie | 54 | Apply Effect On Hit | Chance during revive from SCP-049 | Scp, Revived | A zombie that when attacking a player, will apply the poisoned effect for 10 seconds.
 Speedster Zombie | 55 | Effect Enabler | Chance during revive from SCP-049 | Scp, Revived | A zombie that is faster than others.
 Husk | 56 | Apply Husk Infection On Hit | Guaranteed when a player doesn't save themselves from a Husk Infection | Other | When a Husk takes over the body, a random spectator (if the player was alive when the Husk takes over) takes control of the player OR the player (if the player is dead) revives into a Husk.
 Teleport Zombie | 57 | Effect Enabler, Teleport | Chance during revive from SCP-049 | Scp, Revived | A zombie that can set a teleport spot, and then teleport to that spot.
