@@ -31,3 +31,4 @@ ADATS-I [Unsupported] | Logicer | 46 | Cannot Spawn | 0 | A grenade launcher. Th
 Portable Intercom | Radio | 47 | 10% Chance to spawn in MicroHID, 096's Room, GR-18, 106's Room, and Heavy Test Room | 1 | When turned on/off, it will grant global intercom to the user.
 Husk Grenade | Flash Bang | 48 | 10% Chance to spawn in MicroHID, Heavy Armory, 049's Armory, 096's Room, 079's Armory | 5 | When detonated, it will give every human a husk infection if in range of detonation.
 Calyxanide | Adrenline | 49 | 50% Chance to spawn in 939's Room, Heavy Armory, 049's Armory, 079's Armory | 2 | When used, it will cure a player of a Husk Infection.
+TeleWand | Jailbird | 50 | 10% Chance to spawn in 079's Armory | 1 | When primary fire (left click), will save the spot, on secondary fire (right click), will teleport the player to the saved spot
