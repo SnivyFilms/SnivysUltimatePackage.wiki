@@ -30,3 +30,4 @@ Poisonous Zombie | 54 | Apply Effect On Hit | Chance during revive from SCP-049 
 Speedster Zombie | 55 | Effect Enabler | Chance during revive from SCP-049 | Scp, Revived | A zombie that is faster than others.
 Husk | 56 | Apply Husk Infection On Hit | Guaranteed when a player doesn't save themselves from a Husk Infection | Other | When a Husk takes over the body, a random spectator (if the player was alive when the Husk takes over) takes control of the player OR the player (if the player is dead) revives into a Husk.
 Teleport Zombie | 57 | Effect Enabler, Teleport | Chance during revive from SCP-049 | Scp, Revived | A zombie that can set a teleport spot, and then teleport to that spot.
+Sound Breaker 173 | 58 | Sound Breaker | 10% Chance to spawn instead of any SCP | Scp | A 173 that can reduce the blink interval and range for a short amount of time.
