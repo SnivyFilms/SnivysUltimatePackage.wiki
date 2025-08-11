@@ -1,1 +1,0 @@
-When the MicroHID kills a player, they evaporate instead of flopping onto the floor.

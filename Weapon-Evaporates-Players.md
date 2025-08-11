@@ -1,0 +1,1 @@
+When a configured weapon kills a player, they evaporate instead of flopping onto the floor.
