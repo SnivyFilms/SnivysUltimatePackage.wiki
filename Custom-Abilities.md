@@ -25,10 +25,12 @@ Martyrdom | Martyrdom | Passive Ability | Explosive death.
 Pocket Dimension Escape Chance | PocketDimensionEscapeChance | Passive Ability | Can configure a custom escape chance from the pocket dimension.
 Reactive Hume Shield | ReactiveHume | Passive Ability | A Hume Shield that builds up, that reduces incoming damage.
 Remove Disguise | RemoveDisguise | Active Ability | The ability to remove their disguise, I.E. If MTF, become CI, and vise versa.
+Replicator | Replicator | Active Ability | An ability to spawn a dummy, to decieve players.
 Restricted Escape | RestrictedEscape | Passive Ability | This just restricts player escapes for custom roles that has this ability.
 Restricted Items | RestrictedItem | Passive Ability | This allows a specific set of restricted items. This is usually complemented with other abilities.
 Reviving Mist | RevivingMist | Active Ability | Allows the user to revive other players that recently died.
 Scale Ability | ScaleAbility | Passive Ability | This sets a players scale.
+Sound Breaker | SoundBreaker | Active Ability | For SCP-173 ONLY, sets the blink cooldown to a low value but also reduces blinks range.
 Speed On Kill | SpeedOnKill | Passive Ability | Gives a speed boost on kill.
 Team Convert On Kill | TeamConvertOnKill | Passive Ability | When a player kills another, they will be converted to the player's side.
 Teleport | Teleport | Active Ability | Toggle the first time to set a teleport spot, then later toggle it again to teleport to the set spot.
