@@ -20,7 +20,7 @@ Infinite Pills | Painkillers | 34 | 50% Chance to appear in a Misc Locker, 939's
 Cluster Grenade | Grenade | 36 | 15% Chance to appear in Light Armory, Heavy Armory, 049/173 Armory, Surface Nuke, 079's Armory | 1 | When exploding, it spawns more grenades.
 Additional Health 207 | Anti SCP-207 | 37 | 25% Chance to appear in MicroHID, 079's Armory, 106's Room | 1 | When consumed, it adds more health to the player until they die.
 Nebula Carapace | Light Armor | 38 | 25% Chance in GR-18 Glass Box, Heavy Armory, 049's Armory, Old 173's Room at the bottom of the stairs, 939's room, PC-15 room | 1 | The armor is so light and makes the user feel lighter, as it gives the user to have lower gravity.
-Viper PDW | Crossvec | 39 | Spawns on MTF Vanguard, 25% Chance to appear in Heavy Armory, 049 Armory, Inside 096 Containment Chamber, Inside 079's Armory | 1 | A firearm that does different damage at different ranges.
+Viper PDW | Crossvec | 39 | Spawns on MTF Vanguard, 25% Chance to appear in Heavy Armory, 049 Armory, Inside 096 Containment Chamber, Inside 079's Armory | 1 | A firearm that does more damage the farther away the target is.
 Pathfinder | COM-18 | 40 | Spawns on MTF Vanguard | 1 | A firearm that when hitting a foe, causes them to take increased damage for a short amount of time.
 X-57 Helios Beam | E11SR | 41 | 20% Chance to appear in MicroHID Room, 079's Armory | 1 | It's an E11 but it fires lasers!
 Multibang | Flash Bang | 42 | 15% Chance in Light Armory, Heavy Armory, 049's Armory, 079's Armory, Surface Nuke Room | 2 | When the initial detonates, the spawns others to detonate after a bit of time.
