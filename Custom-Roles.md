@@ -32,7 +32,9 @@ Speedster Zombie | 55 | Effect Enabler | Chance during revive from SCP-049 | Scp
 Husk | 56 | Apply Husk Infection On Hit | Guaranteed when a player doesn't save themselves from a Husk Infection | Other | When a Husk takes over the body, a random spectator (if the player was alive when the Husk takes over) takes control of the player OR the player (if the player is dead) revives into a Husk.
 Teleport Zombie | 57 | Effect Enabler, Teleport | Chance during revive from SCP-049 | Scp, Revived | A zombie that can set a teleport spot, and then teleport to that spot.
 Sound Breaker 173 | 58 | Sound Breaker | 10% Chance to spawn when SCP-173 spawns. | Scp | A 173 that can reduce the blink interval and range for a short amount of time.
-Chaos Replicant | 59 | 
+Chaos Replicant | 59 | Replicator | 5% Chance during a CI Spawn Wave | Chaos | A Chaos Insurgent that can make a decoy and control it for a short amount of time.
+Dwarf Class D | 60 | Scale, Infinite Stamina, Restricted Items, Custom Escape | 15% Chance at round start. | ClassD | A smaller class D with infinite stamina, but has restricted items and lower health.
+Paper Man | 61 | Scale | Cannot Spawn Naturally | Other | Thin as paper.
 
 # Free Custom Roles
 Free Custom Roles is a system that allows users to make their own custom roles. 
