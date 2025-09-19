@@ -16,6 +16,8 @@ Freezing Temperatures | Disruptive | The thermostat in the facility broke and it
 Snowballs Vs SCPs [Disabled] | Disruptive | Causes a snowball fight to start.
 Operation Crossfire | Disruptive | A military simulator event where MTF, Scientists, and D-Class has goals they need to achieve, D-Class will be able to hold the Scientists hostage initially, as MTF needs to save them. MTF and Scientists have to upgrade a keycard and get out of the facility, as D-Class wants to hold the cards and stop MTF. This event cannot be started automatically by chance.
 Low Gravity Facility | Non-disruptive | The facility has lower gravity. Making jumps for floaty
+Random Items | Disruptive | Causes all the items to be randomized.
+Unspectable Players | Non-Disruptive | Makes all players unable to be spectated.
 
 Chaos Event Functions, a lot of this can be customized to your hearts content.
 Function | Description
