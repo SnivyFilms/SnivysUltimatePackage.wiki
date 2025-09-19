@@ -103,7 +103,7 @@ Max Health | Determines the max health of the custom role
 Name | This is what will be shown **TO THE PLAYER** when they get the custom role
 Description | This is where you should give extra information for the player when they get the custom role
 Custom Info | This is what will be shown to other players
-Custom Abilities | This will grant custom abilities to the role. [Reference this](https://github.com/SnivyFilms/SnivysUltimatePackage/wiki/Custom-Abilities) for custom abilities. Adding a custom ability is easy, all you need to do is provide the `ability_type`, I.E. `ability_type: 'RestrictedEscape'` to add Restricted Escape, it should populate the config on server restart once you do that to give all other options for Restricted Escape.
+Custom Abilities | This will grant custom abilities to the role. [Reference this](https://github.com/SnivyFilms/SnivysUltimatePackage/wiki/Custom-Roles#custom-abilities) for custom abilities. Adding a custom ability is easy, all you need to do is provide the `ability_type`, I.E. `ability_type: 'RestrictedEscape'` to add Restricted Escape, it should populate the config on server restart once you do that to give all other options for Restricted Escape.
 Inventory | Gives a list of items that the player will get at when they spawn in. You can include custom items too with their name
 Ammo | Gives a list of ammo that the player will get when they spawn in.
 Spawn Properties Limit | This determines how many of the custom role can spawn in per round. 0 = None.
