@@ -32,4 +32,4 @@ Portable Intercom | Radio | 47 | 10% Chance to spawn in MicroHID, 096's Room, GR
 Husk Grenade | Flash Bang | 48 | 10% Chance to spawn in MicroHID, Heavy Armory, 049's Armory, 096's Room, 079's Armory | 5 | When detonated, it will give every human a husk infection if in range of detonation.
 Calyxanide | Adrenline | 49 | 50% Chance to spawn in 939's Room, Heavy Armory, 049's Armory, 079's Armory | 2 | When used, it will cure a player of a Husk Infection.
 TeleWand | Jailbird | 50 | 10% Chance to spawn in 079's Armory | 1 | When primary fire (left click), will save the spot, on secondary fire (right click), will teleport the player to the saved spot
-Lunar Lob | Grenade | 51 | 15% Chance to spawn in Light Armory, GR-18, Gate A, Gate B | 2 | When detonated, grants low gravity to players
+Lunar Lob | Grenade | 51 | 15% Chance to spawn in Light Armory, GR-18, Gate A, Gate B | 2 | When detonated, grants low gravity to players for a short amount of time.
