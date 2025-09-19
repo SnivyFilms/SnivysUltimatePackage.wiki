@@ -96,7 +96,7 @@ free_custom_roles1:
 Parameter | Description
 :---: | :------
 Chance | Determines the chance (0-100) of it the role spawning
-Start Team | [Reference this](https://github.com/SnivyFilms/SnivysUltimatePackage/wiki/Custom-Roles-API)
+Start Team | [Reference this](https://github.com/SnivyFilms/SnivysUltimatePackage/wiki/Custom-Roles#custom-roles-api)
 Id | The identifier by uint for the custom role. This must be unique per custom role.
 Role | This determines the role that the player will be.
 Max Health | Determines the max health of the custom role
