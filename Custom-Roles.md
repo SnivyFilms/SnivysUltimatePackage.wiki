@@ -35,6 +35,7 @@ Sound Breaker 173 | 58 | Sound Breaker | 10% Chance to spawn when SCP-173 spawns
 Chaos Replicant | 59 | Replicator | 5% Chance during a CI Spawn Wave | Chaos | A Chaos Insurgent that can make a decoy and control it for a short amount of time.
 Dwarf Class D | 60 | Scale, Infinite Stamina, Restricted Items, Custom Escape | 15% Chance at round start. | ClassD | A smaller class D with infinite stamina, but has restricted items and lower health.
 Paper Man | 61 | Scale | Cannot Spawn Naturally | Other | Thin as paper.
+Quantum Gravity Researcher | 62 | None | 15% Chance to spawn when a scientist spawns | Scientist | A scientist that specializes in gravity related effects.
 
 # Free Custom Roles
 Free Custom Roles is a system that allows users to make their own custom roles. 
@@ -190,3 +191,4 @@ Sound Breaker | SoundBreaker | Active Ability | For SCP-173 ONLY, sets the blink
 Speed On Kill | SpeedOnKill | Passive Ability | Gives a speed boost on kill.
 Team Convert On Kill | TeamConvertOnKill | Passive Ability | When a player kills another, they will be converted to the player's side.
 Teleport | Teleport | Active Ability | Toggle the first time to set a teleport spot, then later toggle it again to teleport to the set spot.
+Unspectatable | Unspectatable | Passive Ability | Prevents other players from spectating the player that has the ability.
