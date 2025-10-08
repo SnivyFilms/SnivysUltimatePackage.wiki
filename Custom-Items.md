@@ -13,7 +13,7 @@ Phantom Pulse | FSP-9 | 27 | 25% Chance in Gate A, Gate B, GR-18. | 1 | When fir
 Silent Serenade | COM-18 | 28 | 20% Chance in 173 Armory, GR-18, 096 Room, PC-15. | 1 | When fired at someone, they will become tranquilized, SCPs have a resistance chance for it not to work, applying multiple tranquilizations will make the target more resistant to it.
 SCP-1499 | SCP-268 | 29 | 10% Chance in MicroHID, 079's Room, In the escape hall building. | 1 | When putting on, will teleport you to a fixed point on the map for a specified amount of time.
 PB-42 | Flash Bang | 30 | 50% Chance in Surface Nuke Room, HCZ Armory, 096s Room. | 5 | When throwing, will open doors and disconnect SCP-079 if 079 is at that camera.
-Amnesioflux | SCP500 | 31 | 100% Chance in 096s room. | 1 | When consumed, removes you as a target from 096, just make sure you're not looking at him when you take it.
+Amnesioflux | SCP-500 | 31 | 100% Chance in 096s room. | 1 | When consumed, removes you as a target from 096, just make sure you're not looking at him when you take it.
 C4 | Grenade | 32 | 10% Chance in Light Armory, 25% Chance in Heavy Armory, 50% Chance in 049 Armory and 079's Armory, 100% Chance in Surface Nuke | 5 | A grenade that can be remotely detonated, requires a radio to detonate (by base).
 SCP-2818 | E11SR | 33 | 10% Chance in MicroHID, 079's Armory | 1 | When fired, you are the bullet. This will kill the shooter but will do a lot of damage to the target. Note due to SL's Anticheat, the player's ragdoll wont be on the target, sorry :<.
 Infinite Pills | Painkillers | 34 | 50% Chance to appear in a Misc Locker, 939's Room, Heavy Test Room | 3 | When consumed, the pills dont go away, it wont heal you however. This is entirely a joke item.
@@ -33,3 +33,6 @@ Husk Grenade | Flash Bang | 48 | 10% Chance to spawn in MicroHID, Heavy Armory, 
 Calyxanide | Adrenline | 49 | 50% Chance to spawn in 939's Room, Heavy Armory, 049's Armory, 079's Armory | 2 | When used, it will cure a player of a Husk Infection.
 TeleWand | Jailbird | 50 | 10% Chance to spawn in 079's Armory | 1 | When primary fire (left click), will save the spot, on secondary fire (right click), will teleport the player to the saved spot
 Lunar Lob | Grenade | 51 | 15% Chance to spawn in Light Armory, GR-18, Gate A, Gate B | 2 | When detonated, grants low gravity to players for a short amount of time.
+Cognitohazard Charm | Coin | 52 | 10% Chance to spawn in a locker | 1 | When having this item in your inventory, prevents 096 from enraging onto the holder for a short amount of time.
+Bottle of Rum | SCP-207 | 53 | 35% Chance to spawn in a locker | 5 | It's rum, what else do you want me to say.
+F4 | Flash Bang | 54 | 10% Chance in Light Armory, 25% Chance in Heavy Armory, 50% Chance in 049 Armory and 079's Armory, 100% Chance in Surface Nuke | 5 | A flashbang that can be remotely detonated.
