@@ -7,3 +7,4 @@ vve stop | vvevents.stop | Remote Admin, Server Console | Stops any active event
 startvote | vvvotes.start | Remote Admin, Server Console | Starts a vote.
 .vote | None | Player Console | Responds to an active vote
 .detonate | None | Player Console | Detonates C4, assuming requirements are met.
+VVUPActiveModules | None | Player Console, Remote Admin, Server Console | Shows the active modules from the plugin
