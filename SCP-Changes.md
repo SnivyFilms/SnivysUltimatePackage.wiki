@@ -5,3 +5,5 @@ Use %spectators% to get the spectators.
 Use %timebeforespawnwave% to get the amount of time remaining before the respawn wave.
 
 When 106 spawns, he will have the health set low, but has a damage resistance against bullets.
+
+106 and 049 has the ability to one shot again
