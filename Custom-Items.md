@@ -36,3 +36,5 @@ Lunar Lob | Grenade | 51 | 15% Chance to spawn in Light Armory, GR-18, Gate A, G
 Cognitohazard Charm | Coin | 52 | 10% Chance to spawn in a locker | 1 | When having this item in your inventory, prevents 096 from enraging onto the holder for a short amount of time.
 Bottle of Rum | SCP-207 | 53 | 35% Chance to spawn in a locker | 5 | It's rum, what else do you want me to say.
 F4 | Flash Bang | 54 | 10% Chance in Light Armory, 25% Chance in Heavy Armory, 50% Chance in 049 Armory and 079's Armory, 100% Chance in Surface Nuke | 5 | A flashbang that can be remotely detonated.
+Guardian Grenade | Grenade | 55 | 10% Chance in Light Armory, 25% Chance in Heavy Armory | 1 | A grenade that detonates when a player gets close
+AED | Medkit | 56 | 25% Chance to spawn in Misc Lockers | 3 | A medkit that can revive a deceased player.
