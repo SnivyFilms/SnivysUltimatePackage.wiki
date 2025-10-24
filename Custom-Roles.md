@@ -36,6 +36,8 @@ Chaos Replicant | 59 | Replicator | 5% Chance during a CI Spawn Wave | Chaos | A
 Dwarf Class D | 60 | Scale, Infinite Stamina, Restricted Items, Custom Escape | 15% Chance at round start. | ClassD | A smaller class D with infinite stamina, but has restricted items and lower health.
 Paper Man | 61 | Scale | Cannot Spawn Naturally | Other | Thin as paper.
 Quantum Gravity Researcher | 62 | None | 15% Chance to spawn when a scientist spawns | Scientist | A scientist that specializes in gravity related effects.
+Class-D Druggy | 63 | Addicted | 15% Chance to spawn when a class d spawns | Class-D | A Class-D who loves painkillers and adreline
+Tesla Techinician | 64 | Ignore Teslas | 15% Chance to spawn when a scientist spawns | Scientist | A scientist who works on tesla gates and knows how to evade them.
 
 # Free Custom Roles
 Free Custom Roles is a system that allows users to make their own custom roles. 
@@ -161,8 +163,9 @@ Active Abilities are abilities that requires user input to activate. This is mor
 
 Custom Ability | AbilityName | Ability Type | Description
 :---: | :---: | :---: | :------
-Active Camo | ActiveCamo | Active Ability | For a set amount of time, allows the player to go invisible unless they fire their weapon, opening/closing doors will reapply the effect.
 Ability Remover | AbilityRemover | Passive Ability | Clears abilities, helpful if you have multiple plugins with custom roles and some custom role abilities are given to the wrong custom role.
+Active Camo | ActiveCamo | Active Ability | For a set amount of time, allows the player to go invisible unless they fire their weapon, opening/closing doors will reapply the effect.
+Addicted | Addicted | Passive Ability | Go for a set amount of time without taking a specific item(s) and the player will experience negative effects.
 Apply Effect On Hit | ApplyEffectOnHit | Passive Ability | When a player with this ability attacks another player, it will give them an effect.
 Apply Husk Infection On Hit | ApplyHuskInfection | Passive Ability | When a player with this ability attacks another player, it gives them a chance to give them a husk infection.
 Custom Role Escape | CustomRoleEscape | Passive Ability | When a player that has this ability tries to escape, you can give them a set role or custom role.
@@ -176,6 +179,7 @@ Giving Candy Ability | GivingCandyAbility | Passive Ability | Gives candy that's
 Gravity Adjuster | GravityAdjuster | Passive Ability | Adjusts the player's gravity on a per ability basis
 Healing Mist | HealingMist | Active Ability | Activates a short term healing AOE effect.
 Heal on Kill | HealOnKill | Passive Ability | Heals on kill, hopefully self explainitory on what that does.
+Ignore Teslas | IgnoreTeslas | Passive Ability | Disables activating tesla gates and recieving damage from tesla gates.
 Infinite Stamina | InfiniteStamina | Passive Ability | Gives the player infinite stamina.
 Life Steal | LifeSteal | Passive Ability | When dealing damage, the attacker gains back a % of health.
 Martyrdom | Martyrdom | Passive Ability | Explosive death.
