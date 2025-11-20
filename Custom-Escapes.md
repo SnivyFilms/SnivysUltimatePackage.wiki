@@ -5,7 +5,7 @@ At the normal escape location, server hosts can pick:
 - If they need to be detained
 - Displayed message when they escape
 
-# Custom Escape Locations:
+# Custom Escape Locations
 Along with the Default Escape Location options, server hosts can also determine:
 - The custom escape point
 > [!CAUTION]
