@@ -6,7 +6,7 @@ When Warhead is started, SCP-096 will be enraged for the duration (or remaining 
 Brings back the old 106 mechanics
 Lower overall health
 Has the bullet resistance
-# SCP-1576
+# SCP-1576 Changes
 Tells how many players are in spectator
 Tells how many players of a specific custom role is alive
 Tells how many players of a specific role is alive
